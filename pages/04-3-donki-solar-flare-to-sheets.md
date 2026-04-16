@@ -1,4 +1,4 @@
-# 4-3. DONKI Solar flare 데이터 스프레드시트 적재
+[TOC]
 
 이번 실습에서는 NASA의 `DONKI Solar Flare` 데이터를 주기적으로 수집해 Google Spreadsheet에 적재하고, 적재 결과를 이메일로 보내는 워크플로우를 만들어봅니다.
 
